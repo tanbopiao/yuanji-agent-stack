@@ -23,3 +23,18 @@ tests/test_core.py
 ```
 python3 mcp_server.py（stdio）
 ```
+
+---
+
+<!-- daotong-oss -->
+## Open Source · 开源信息
+
+**English**: YUANJI Agent Stack (yuanji-agent-stack) — part of the ZONGYUAN Daotong operator suite. 治理内核栈：身份、纪律、状态三层先行，栈不成不对外服务。 Ships with a zero-dependency MCP server (stdio JSON-RPC 2.0).
+
+- **License / 许可证**: MIT
+- **快速开始 / Quick Start**: `python3 mcp_server.py`（MCP stdio：initialize → tools/list → tools/call，无外部依赖）
+- **算子 / Operators**: `yuanji.compose.v1`
+- **MCP 工具 / Tools**: `compose`
+- **关键词 / Keywords**: 道统、宗源、MCP、Model-Context-Protocol、AI-Agent、算子、ZONGYUAN、yuanji-agent-stack、YUANJI Agent Stack
+- **总目录 / Catalog**: https://www.huodouai.com/daotong/ ｜ [机器可读目录](https://www.huodouai.com/daotong/daotong-catalog.json) ｜ [Agent 入口](https://www.huodouai.com/daotong/llms.txt)
+- **仓库 / Repos**: https://gitcode.com/zongyuangen/yuanji-agent-stack · https://atomgit.com/zongyuangen/yuanji-agent-stack

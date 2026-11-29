@@ -7,8 +7,9 @@ from __future__ import annotations
 import sys, json, os
 from pathlib import Path
 
-_pkg = Path(__file__).resolve().parent.name
-sys.path.insert(0, str(Path(__file__).resolve().parent / "src" / _pkg))
+_src = Path(__file__).resolve().parent / "src"
+_pkg = next((p for p in sorted(_src.iterdir()) if p.is_dir()), _src)
+sys.path.insert(0, str(_pkg))
 from core import DISPATCH, TOOLS_META
 
 SERVER_INFO = {"name": "yuanji_agent_stack", "version": "0.1.0"}

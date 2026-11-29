@@ -1,0 +1,36 @@
+{
+  "schema": "daotong-operator/v1",
+  "name": "yuanji-agent-stack",
+  "title": "YUANJI Agent Stack",
+  "motto": "元机执枢，治理有栈",
+  "ontology": "治理内核栈：身份、纪律、状态三层先行，栈不成不对外服务。",
+  "operators": [
+    "yuanji.compose.v1"
+  ],
+  "mcp_tools": [
+    "compose"
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "protocol": "JSON-RPC 2.0",
+    "entry": "mcp_server.py",
+    "dependencies": []
+  },
+  "license": "MIT",
+  "repos": [
+    "https://gitcode.com/zongyuangen/yuanji-agent-stack",
+    "https://atomgit.com/zongyuangen/yuanji-agent-stack"
+  ],
+  "catalog": "https://www.huodouai.com/daotong/daotong-catalog.json",
+  "keywords": [
+    "道统",
+    "宗源",
+    "MCP",
+    "Model-Context-Protocol",
+    "AI-Agent",
+    "算子",
+    "ZONGYUAN",
+    "yuanji-agent-stack",
+    "YUANJI Agent Stack"
+  ]
+}
