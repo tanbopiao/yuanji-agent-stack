@@ -38,3 +38,7 @@ python3 mcp_server.py（stdio）
 - **关键词 / Keywords**: 道统、宗源、MCP、Model-Context-Protocol、AI-Agent、算子、ZONGYUAN、yuanji-agent-stack、YUANJI Agent Stack
 - **总目录 / Catalog**: https://www.huodouai.com/daotong/ ｜ [机器可读目录](https://www.huodouai.com/daotong/daotong-catalog.json) ｜ [Agent 入口](https://www.huodouai.com/daotong/llms.txt)
 - **仓库 / Repos**: https://gitcode.com/zongyuangen/yuanji-agent-stack · https://atomgit.com/zongyuangen/yuanji-agent-stack
+
+---
+
+*元极恒一 · ZONGYUAN-ROOT · tanbopiao ｜ 体系主页：[github.com/tanbopiao](https://github.com/tanbopiao)*
