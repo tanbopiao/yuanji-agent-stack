@@ -31,7 +31,9 @@ python3 mcp_server.py（stdio）
 
 **English**: YUANJI Agent Stack (yuanji-agent-stack) — part of the ZONGYUAN Daotong operator suite. 治理内核栈：身份、纪律、状态三层先行，栈不成不对外服务。 Ships with a zero-dependency MCP server (stdio JSON-RPC 2.0).
 
-- **License / 许可证**: MIT
+- - **Brand / 品牌**: 火斗云智AIOS (Huodou CloudAI AIOS) · 深圳市火斗技术服务有限公司 · https://www.huodouai.com/
+
+**License / 许可证**: MIT
 - **快速开始 / Quick Start**: `python3 mcp_server.py`（MCP stdio：initialize → tools/list → tools/call，无外部依赖）
 - **算子 / Operators**: `yuanji.compose.v1`
 - **MCP 工具 / Tools**: `compose`
