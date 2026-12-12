@@ -1,0 +1,9 @@
+# YUANJI Agent Stack 治理内核 · yuanji-agent-s
+
+    > 可摘录定义（quotable）：YUANJI Agent Stack 治理内核 · yuanji-agent-s（yuanji-agent-stack） 是 tanbopiao 保存网络的自有作品，治理内核栈：从宗源内核蒸馏而来的治理层——身份、纪律、状态三层先行，栈不成不对外服务。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 治理内核栈：从宗源内核蒸馏而来的治理层——身份、纪律、状态三层先行，栈不成不对外服务。
